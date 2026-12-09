@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite
+.pytest_cache/
+.coverage
+.env
+*.egg-info/
+testing.ini
+
